@@ -95,13 +95,6 @@ body::before {
     box-sizing: border-box;
 }
 
-@media (max-width: 600px) {
-    .rsvp-form {
-        width: calc(200vw - 32px);
-        max-width: 200%;
-    }
-}
-
 .links:hover {
     background-color: #fff;
     color: #000;
