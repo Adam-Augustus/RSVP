@@ -6,7 +6,7 @@
 }
 
 body {
-    background: linear-gradient(30deg, #e95950,#bc2a8d, #fccc63, #8a3ab9);
+    background: linear-gradient(30deg, #18392b, #2f5d50, #6b8e23, #b7c99a);
 	background-size: 450% 450%;
 	animation: gradient 10s ease infinite;
 }
@@ -87,7 +87,7 @@ body {
 
 .links:hover {
     background-color: #fff;
-    color: #000
+    color: #000;
     border: solid var(--color-main) 2px;
 }
 
