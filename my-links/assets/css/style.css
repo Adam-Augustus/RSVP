@@ -18,8 +18,7 @@ body::before {
     inset: 0;
     z-index: -1;
     background:
-        linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3)),
-        url('../happygato.jpeg') center / cover no-repeat;
+        url('../sideborder.jpeg') center / cover no-repeat;
     filter: blur(2px);
     transform: scale(1.03);
 }
@@ -32,11 +31,12 @@ body::before {
 
 
 #Photo {
-    width: 100px;
-    height: 100px;
+    width: 150px;
+    height: auto;
     display: block;
-    margin: 8px auto 13px;
-    border-radius: 25%;
+    margin-inline: auto;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 20px;
 }
 
 #Name {
@@ -72,7 +72,7 @@ body::before {
 
 .links {
     display: block;
-        background-color: rgba(255, 255, 255, 0.0 );
+    background-color: rgba(0, 0, 0, 0.7);
     color: var(--color-text);
     font-family: var(--font);
     text-align: center;
