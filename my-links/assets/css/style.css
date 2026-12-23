@@ -20,7 +20,6 @@ body::before {
     background:
         url('../sideborder.jpeg') center / cover no-repeat;
     filter: blur(2px);
-    transform: scale(1.03);
 }
 
 
